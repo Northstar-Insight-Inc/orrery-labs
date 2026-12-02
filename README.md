@@ -10,6 +10,7 @@ There is no account to create and nothing to pay. We collect no usage data.
 
 | Folder | What it holds |
 |---|---|
+| [`library/`](library/README.md) | Curated open resources for data production, governance, software development and consumption. |
 | [`labs/`](labs/README.md) | Hands-on learning labs. Each has outcomes, steps, a way to check your work, and its known limits. |
 | [`builds/`](builds/README.md) | One small open-source tool each quarter, built to take a repeated manual job off a team's plate. |
 | [`tools/`](tools/check_labs.py) | The structure check that runs on every change. |
