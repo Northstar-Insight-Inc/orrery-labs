@@ -6,10 +6,15 @@ Orrery Labs is the free, open-source lab collection from [Orrery](https://orrery
 
 There is no account to create and nothing to pay. We collect no usage data.
 
+## Start with one build
+
+[Run an offline data product](labs/01-evidence-to-decision/README.md) to get from replayed source events to a verified invoice decision, then [fork Orrery Labs](https://github.com/Northstar-Insight-Inc/orrery-labs/fork) and [report a blocker or edge case](library/adoption.md) if you choose. See the [admission standard](library/admission-standard.md) for why a resource makes the cut.
+
 ## What is here
 
 | Folder | What it holds |
 |---|---|
+| [`library/`](library/README.md) | Curated open resources for data production, governance, software development and consumption. |
 | [`labs/`](labs/README.md) | Hands-on learning labs. Each has outcomes, steps, a way to check your work, and its known limits. |
 | [`builds/`](builds/README.md) | One small open-source tool each quarter, built to take a repeated manual job off a team's plate. |
 | [`tools/`](tools/check_labs.py) | The structure check that runs on every change. |

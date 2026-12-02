@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "verified_date": "2026-12-02",
+  "description": "Curated primary references and pinned open-source project pointers. No copied source code or inferred fork URLs.",
+  "sources": [
+    {
+      "id": "DM.1-R01",
+      "section": "DM.1",
+      "title": "CloudEvents",
+      "upstream": "https://github.com/cloudevents/spec",
+      "revision": "5391e18c64aafafddcf7ba078e40e07d48352fb1",
+      "license": "Apache-2.0",
+      "license_evidence": "https://github.com/cloudevents/spec/blob/5391e18c64aafafddcf7ba078e40e07d48352fb1/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Define a portable event envelope. It does not prescribe ordering or deduplication; the producing system must make those decisions."
+    },
+    {
+      "id": "DM.1-W01",
+      "section": "DM.1",
+      "title": "NASA Systems Engineering Handbook",
+      "upstream": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "mode": "reference-only",
+      "role": "Use the technical process chapters for requirements, interfaces, verification and validation."
+    },
+    {
+      "id": "DM.1-W02",
+      "section": "DM.1",
+      "title": "SEBoK",
+      "upstream": "https://sebokwiki.org/",
+      "mode": "reference-only",
+      "role": "Use the technical management knowledge area to plan risk, decisions, configuration control and reviews."
+    },
+    {
+      "id": "DM.1-W03",
+      "section": "DM.1",
+      "title": "arc42 architecture template",
+      "upstream": "https://github.com/arc42/arc42-template",
+      "mode": "reference-only",
+      "role": "Use its architecture views to explain boundaries, deployment, quality scenarios and risks. Link-only here; the template is CC BY-SA 4.0."
+    },
+    {
+      "id": "DM.1-W04",
+      "section": "DM.1",
+      "title": "Google Site Reliability Engineering",
+      "upstream": "https://sre.google/sre-book/table-of-contents/",
+      "mode": "reference-only",
+      "role": "Start with service-level objectives and data processing pipelines; turn a freshness promise into a signal with an owner."
+    },
+    {
+      "id": "DM.1-W05",
+      "section": "DM.1",
+      "title": "Data Engineering Zoomcamp",
+      "upstream": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "mode": "reference-only",
+      "role": "Compare batch and streaming approaches; start with the orchestration and ingestion exercises. Course materials are linked, not republished."
+    },
+    {
+      "id": "DM.2-R01",
+      "section": "DM.2",
+      "title": "Open Data Contract Standard",
+      "upstream": "https://github.com/bitol-io/open-data-contract-standard",
+      "revision": "7c7597ee04ec58f67ea4a9cbcddab2043ff7d01f",
+      "license": "Apache-2.0",
+      "license_evidence": "https://github.com/bitol-io/open-data-contract-standard/blob/7c7597ee04ec58f67ea4a9cbcddab2043ff7d01f/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Give producer and consumer a consistent way to describe schema, quality and support expectations."
+    },
+    {
+      "id": "DM.2-R02",
+      "section": "DM.2",
+      "title": "OpenLineage",
+      "upstream": "https://github.com/OpenLineage/OpenLineage",
+      "revision": "da84ec47ed36756d9eac95e312268f4abb2a2764",
+      "license": "Apache-2.0",
+      "license_evidence": "https://github.com/OpenLineage/OpenLineage/blob/da84ec47ed36756d9eac95e312268f4abb2a2764/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Emit and inspect job, run and dataset evidence; instrumentation is still needed for every hop."
+    },
+    {
+      "id": "DM.2-W01",
+      "section": "DM.2",
+      "title": "PostgreSQL: Constraints",
+      "upstream": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "mode": "reference-only",
+      "role": "Make keys, relationships and valid ranges executable; do not rely on a spreadsheet convention."
+    },
+    {
+      "id": "DM.2-W02",
+      "section": "DM.2",
+      "title": "W3C DCAT 3",
+      "upstream": "https://www.w3.org/TR/vocab-dcat-3/",
+      "mode": "reference-only",
+      "role": "Describe discoverable datasets and distributions; a catalog record is not evidence of data quality."
+    },
+    {
+      "id": "DM.2-W03",
+      "section": "DM.2",
+      "title": "Great Expectations documentation",
+      "upstream": "https://docs.greatexpectations.io/",
+      "mode": "reference-only",
+      "role": "Pair quality checks with explicit failure handling and evidence a steward can inspect."
+    },
+    {
+      "id": "DA.1-R01",
+      "section": "DA.1",
+      "title": "The Carpentries: Version Control with Git",
+      "upstream": "https://github.com/swcarpentry/git-novice",
+      "revision": "ae48b336d0b820525f8370262d10b745ec3e99ad",
+      "license": "CC BY 4.0 (lessons); MIT (software, unless noted)",
+      "license_evidence": "https://github.com/swcarpentry/git-novice/blob/ae48b336d0b820525f8370262d10b745ec3e99ad/LICENSE.md",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Practice versioning, reviewing changes and recovering a reproducible baseline."
+    },
+    {
+      "id": "DA.1-W01",
+      "section": "DA.1",
+      "title": "OpenAPI Specification 3.2.1",
+      "upstream": "https://spec.openapis.org/oas/v3.2.1.html",
+      "mode": "reference-only",
+      "role": "Describe an HTTP interface before integrating it. Choose a spec version your tooling actually supports."
+    },
+    {
+      "id": "DA.1-W02",
+      "section": "DA.1",
+      "title": "NIST AI Risk Management Framework",
+      "upstream": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "mode": "reference-only",
+      "role": "Specify intended use, harms, oversight and a way to measure risk; the framework does not certify a product."
+    },
+    {
+      "id": "DA.1-W03",
+      "section": "DA.1",
+      "title": "Full Stack Deep Learning LLM Bootcamp",
+      "upstream": "https://fullstackdeeplearning.com/llm-bootcamp/",
+      "mode": "reference-only",
+      "role": "Study evaluation and deployment patterns; check current tooling independently rather than treating a course example as current production guidance."
+    },
+    {
+      "id": "DA.2-R01",
+      "section": "DA.2",
+      "title": "Open Data Product Standard",
+      "upstream": "https://github.com/bitol-io/open-data-product-standard",
+      "revision": "5f54a17296c3f294ea40c949a2a5ef268c20eb6b",
+      "license": "Apache-2.0",
+      "license_evidence": "https://github.com/bitol-io/open-data-product-standard/blob/5f54a17296c3f294ea40c949a2a5ef268c20eb6b/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Describe what a data product offers, where to access it and how to evaluate its fit."
+    },
+    {
+      "id": "DA.2-R02",
+      "section": "DA.2",
+      "title": "DuckDB",
+      "upstream": "https://github.com/duckdb/duckdb",
+      "revision": "d1621457be7ef9bc09f6ee518d0b1cb3220be921",
+      "license": "MIT",
+      "license_evidence": "https://github.com/duckdb/duckdb/blob/d1621457be7ef9bc09f6ee518d0b1cb3220be921/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Build a local, reproducible SQL readout from files rather than requiring a warehouse account."
+    },
+    {
+      "id": "DA.2-R03",
+      "section": "DA.2",
+      "title": "Evidence",
+      "upstream": "https://github.com/evidence-dev/evidence",
+      "revision": "74babf6d2cdc3457049816c4e3191a766b7e3c4b",
+      "license": "MIT",
+      "license_evidence": "https://github.com/evidence-dev/evidence/blob/74babf6d2cdc3457049816c4e3191a766b7e3c4b/LICENSE",
+      "mode": "upstream-pinned",
+      "organization_fork": null,
+      "role": "Use SQL and Markdown to publish a reviewable data story. Keep metric definitions and freshness visible."
+    },
+    {
+      "id": "DA.2-W01",
+      "section": "DA.2",
+      "title": "dbt semantic models",
+      "upstream": "https://docs.getdbt.com/docs/build/semantic-models",
+      "mode": "reference-only",
+      "role": "Separate measures, entities and dimensions so consumers can reason about a metric and its joins."
+    },
+    {
+      "id": "DA.2-W02",
+      "section": "DA.2",
+      "title": "W3C WCAG quick reference",
+      "upstream": "https://www.w3.org/WAI/WCAG22/quickref/",
+      "mode": "reference-only",
+      "role": "Check keyboard use, text alternatives and non-color cues in a report. Link accessible tabular data alongside charts."
+    }
+  ]
+}
