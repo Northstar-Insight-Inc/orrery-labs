@@ -1,25 +1,19 @@
 # Orrery Open Resource Library
 
-Start with a real decision. Use a primary source to choose a design, then produce evidence a second person can check. This library is free to read and independent of any tool vendor.
+**Build one data product from source to decision, then improve it with real user evidence.** The four sections are reference shelves, not four independent curricula.
 
-| Section | Decision area | Deliverable |
+[Run the starter](../labs/01-evidence-to-decision/README.md) · [Fork Orrery Labs](https://github.com/Northstar-Insight-Inc/orrery-labs/fork) · [Report an edge case](adoption.md)
+
+| Handoff | Use this to decide | Carry this forward |
 |---|---|---|
-| [DM.1 Data Production](01-data-management/01-data-production/README.md) | Systems architecture, systems engineering and systems management | A context diagram, architecture decision, event contract, freshness objective, and replay evidence. |
-| [DM.2 Data Governance](01-data-management/02-data-governance/README.md) | Data architecture: clean, normalized and governed data within systems | A source-to-target map, contract, named steward, integrity tests, and one lineage record. |
-| [DA.1 Software Development](02-data-analytics/01-software-development/README.md) | Design, build, test and release analytics software | A versioned interface, fixture-backed tests, release evidence and, if AI is used, an error analysis and human override. |
-| [DA.2 Data Products and Software Consumption](02-data-analytics/02-data-products-and-software-consumption/README.md) | Deliver usable data products and verify that people can act on them | A published metric definition, reproducible query, accessible output, and a documented reader test. |
+| **1. Produce** | [DM.1 Data Production](01-data-management/01-data-production/README.md) and [CloudEvents](https://github.com/cloudevents/spec/tree/5391e18c64aafafddcf7ba078e40e07d48352fb1). | Replayable event and source identity → data steward. |
+| **2. Govern** | [DM.2 Data Governance](01-data-management/02-data-governance/README.md) and [Open Data Contract Standard](https://github.com/bitol-io/open-data-contract-standard/tree/7c7597ee04ec58f67ea4a9cbcddab2043ff7d01f). | Keys, steward, quality/freshness rules and quarantine behavior → developer. |
+| **3. Build, verify and release** | [DA.1 Software Development](02-data-analytics/01-software-development/README.md), the starter's actual tests, and [Google SRE on canarying releases](https://sre.google/workbook/canarying-releases/). | Commit and test evidence, verified candidate and promotion or refusal → release reviewer and consumer. |
+| **4. Consume** | [DA.2 Data Products and Software Consumption](02-data-analytics/02-data-products-and-software-consumption/README.md) and [Open Data Product Standard](https://github.com/bitol-io/open-data-product-standard/tree/5f54a17296c3f294ea40c949a2a5ef268c20eb6b). | A defined metric, traceable data, and what an operations lead can or cannot decide → product owner. |
+| **5. Learn and repeat** | [GOV.UK moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) and [Orrery's feedback loop](adoption.md). | User attempt, observed blocker, fix or no-change rationale, test, and retest → next release. |
 
-**Data Management: data as a product.** [DM.1 and DM.2](01-data-management/README.md) cover how it is produced, owned and governed.
+## The test for inclusion
 
-**Data Analytics: data products.** [DA.1 and DA.2](02-data-analytics/README.md) cover how software is built and how people use its output to make a decision.
+The [admission standard](admission-standard.md) defines what “elite” means and what disqualifies a source. The [scan](source-review.json) separates five core methods from supporting material and records why each source belongs. The [provenance register](sources.json) records the original source pins and licenses. Core methods are not claims that Orrery ran third-party software. The [paper exercise](practice.md) remains an optional no-code entry point.
 
-Start with the [cross-section exercise](practice.md). Use the [source register](sources.json) for original publishers, exact GitHub revisions, license evidence and copy status.
-
-## How a source earns a place
-
-1. It comes from the maintainer, standards body or original publisher.
-2. It answers a specific practitioner question and supports a checkable artifact. Popularity is not a criterion.
-3. GitHub material is pinned to a reviewed source location and root license. Per-file notices and third-party material still need checking before reuse.
-4. Fork only when Orrery needs a maintained teaching copy or intends to contribute changes. Keep upstream history and notices; record the fork URL and verified parent in the source register. The register's `upstream-pinned` status is not a claimed Northstar fork. External books, standards and mixed-rights courses stay linked unless reproduction rights are verified separately.
-
-Orrery owns its editorial guides, not the linked works. No third-party source is vendored here. Referencing an upstream is not a security audit or a claim that its software was run.
+No paid account is needed to run the starter locally. No third-party source is vendored here, and a pinned upstream is not a Northstar-owned fork. The starter's artifact promotion rehearses a release decision; it is not a production deployment or proof of field adoption.

@@ -6,6 +6,10 @@ Orrery Labs is the free, open-source lab collection from [Orrery](https://orrery
 
 There is no account to create and nothing to pay. We collect no usage data.
 
+## Start with one build
+
+[Run an offline data product](labs/01-evidence-to-decision/README.md) to get from replayed source events to a verified invoice decision, then [fork Orrery Labs](https://github.com/Northstar-Insight-Inc/orrery-labs/fork) and [report a blocker or edge case](library/adoption.md) if you choose. See the [admission standard](library/admission-standard.md) for why a resource makes the cut.
+
 ## What is here
 
 | Folder | What it holds |

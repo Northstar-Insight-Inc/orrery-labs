@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "scan_scope": "All 20 original library entries reviewed for fit; three primary finishing-loop references added. No third-party execution or user validation claimed.",
+  "entries": [
+    {
+      "id": "DM.1-R01",
+      "title": "CloudEvents",
+      "upstream": "https://github.com/cloudevents/spec",
+      "revision": "5391e18c64aafafddcf7ba078e40e07d48352fb1",
+      "license_evidence": "https://github.com/cloudevents/spec/blob/5391e18c64aafafddcf7ba078e40e07d48352fb1/LICENSE",
+      "disposition": "core-method",
+      "reason": "Design the producer's interoperable event envelope; duplicate handling remains a consumer contract.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02",
+      "artifact_and_handoff": "Validate a sample event envelope at a fixed spec version; hand the fixture to the contract reviewer.",
+      "failure_check": "An invalid required event field must be rejected; an identical retry must not be mistaken for a new invoice."
+    },
+    {
+      "id": "DM.1-W01",
+      "title": "NASA Systems Engineering Handbook",
+      "upstream": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Useful for lifecycle management and verification; not a runnable producer-to-consumer implementation.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.1-W02",
+      "title": "SEBoK",
+      "upstream": "https://sebokwiki.org/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Broad systems reference overlaps NASA; use only for technical management questions.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.1-W03",
+      "title": "arc42 architecture template",
+      "upstream": "https://github.com/arc42/arc42-template",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Architecture documentation, not execution evidence; keep the share-alike template upstream.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.1-W04",
+      "title": "Google Site Reliability Engineering",
+      "upstream": "https://sre.google/sre-book/table-of-contents/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Fundamentals duplicate the narrower SRE release-control reading for the first build.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.1-W05",
+      "title": "Data Engineering Zoomcamp",
+      "upstream": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Useful deeper batch/stream learning; course setup and mixed materials not reviewed end to end.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.2-R01",
+      "title": "Open Data Contract Standard",
+      "upstream": "https://github.com/bitol-io/open-data-contract-standard",
+      "revision": "7c7597ee04ec58f67ea4a9cbcddab2043ff7d01f",
+      "license_evidence": "https://github.com/bitol-io/open-data-contract-standard/blob/7c7597ee04ec58f67ea4a9cbcddab2043ff7d01f/LICENSE",
+      "disposition": "core-method",
+      "reason": "Contract schema and examples give steward and consumer a shared versioned interface.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02",
+      "artifact_and_handoff": "Record keys, steward and freshness in a versioned contract and hand its schema to the developer.",
+      "failure_check": "An invalid amount or missing key must fail; a validly shaped duplicate may still need a business-rule check."
+    },
+    {
+      "id": "DM.2-R02",
+      "title": "OpenLineage",
+      "upstream": "https://github.com/OpenLineage/OpenLineage",
+      "revision": "da84ec47ed36756d9eac95e312268f4abb2a2764",
+      "license_evidence": "https://github.com/OpenLineage/OpenLineage/blob/da84ec47ed36756d9eac95e312268f4abb2a2764/LICENSE",
+      "disposition": "supporting",
+      "reason": "Adds orchestration lineage when the starter's source digest is insufficient; not needed for first local run.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.2-W01",
+      "title": "PostgreSQL: Constraints",
+      "upstream": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Useful for enforcing relational integrity once the lab moves to a database.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.2-W02",
+      "title": "W3C DCAT 3",
+      "upstream": "https://www.w3.org/TR/vocab-dcat-3/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Catalog interoperability matters at publication scale, not for one decision report.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DM.2-W03",
+      "title": "Great Expectations documentation",
+      "upstream": "https://docs.greatexpectations.io/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Useful for a larger assertion suite; redundant with local tests for this starter.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.1-R01",
+      "title": "The Carpentries: Version Control with Git",
+      "upstream": "https://github.com/swcarpentry/git-novice",
+      "revision": "ae48b336d0b820525f8370262d10b745ec3e99ad",
+      "license_evidence": "https://github.com/swcarpentry/git-novice/blob/ae48b336d0b820525f8370262d10b745ec3e99ad/LICENSE.md",
+      "disposition": "supporting",
+      "reason": "Good Git onboarding when a reader cannot use fork/branch yet; not a delivery or feedback reference.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.1-W01",
+      "title": "OpenAPI Specification 3.2.1",
+      "upstream": "https://spec.openapis.org/oas/v3.2.1.html",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Use only if an HTTP endpoint is needed; the starter needs an artifact, not an API.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.1-W02",
+      "title": "NIST AI Risk Management Framework",
+      "upstream": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Relevant for a future AI extension, not necessary for deterministic invoice triage.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.1-W03",
+      "title": "Full Stack Deep Learning LLM Bootcamp",
+      "upstream": "https://fullstackdeeplearning.com/llm-bootcamp/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Evaluation background for future AI work; no rating as current production instructions.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.2-R01",
+      "title": "Open Data Product Standard",
+      "upstream": "https://github.com/bitol-io/open-data-product-standard",
+      "revision": "5f54a17296c3f294ea40c949a2a5ef268c20eb6b",
+      "license_evidence": "https://github.com/bitol-io/open-data-product-standard/blob/5f54a17296c3f294ea40c949a2a5ef268c20eb6b/LICENSE",
+      "disposition": "core-method",
+      "reason": "A product descriptor makes the dataset and its output port legible to a consuming team.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02",
+      "artifact_and_handoff": "Give the analyst a versioned descriptor that identifies owner, output location and metric meaning.",
+      "failure_check": "The analyst cannot independently find the output or cannot explain the metric grain."
+    },
+    {
+      "id": "DA.2-R02",
+      "title": "DuckDB",
+      "upstream": "https://github.com/duckdb/duckdb",
+      "revision": "d1621457be7ef9bc09f6ee518d0b1cb3220be921",
+      "license_evidence": "https://github.com/duckdb/duckdb/blob/d1621457be7ef9bc09f6ee518d0b1cb3220be921/LICENSE",
+      "disposition": "supporting",
+      "reason": "Useful SQL engine when moving beyond the small fixture; not required for the local starter.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.2-R03",
+      "title": "Evidence",
+      "upstream": "https://github.com/evidence-dev/evidence",
+      "revision": "74babf6d2cdc3457049816c4e3191a766b7e3c4b",
+      "license_evidence": "https://github.com/evidence-dev/evidence/blob/74babf6d2cdc3457049816c4e3191a766b7e3c4b/LICENSE",
+      "disposition": "supporting",
+      "reason": "Optional reporting frontend after need is established; no evidence that a dashboard improves this decision.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.2-W01",
+      "title": "dbt semantic models",
+      "upstream": "https://docs.getdbt.com/docs/build/semantic-models",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Use a semantic model when teams need shared metric definitions at scale.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "DA.2-W02",
+      "title": "W3C WCAG quick reference",
+      "upstream": "https://www.w3.org/WAI/WCAG22/quickref/",
+      "revision": null,
+      "license_evidence": null,
+      "disposition": "supporting",
+      "reason": "Necessary for a later web UI; the first artifact is JSON, not an accessible UI certification.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "LOOP-W01",
+      "title": "Google SRE Workbook: Canarying Releases",
+      "upstream": "https://sre.google/workbook/canarying-releases/",
+      "disposition": "core-method",
+      "reason": "Defines the baseline, candidate and stop criteria to rehearse before promoting a data product.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02",
+      "artifact_and_handoff": "Write a candidate-vs-baseline promotion rule and pass it to the release reviewer with candidate evidence.",
+      "failure_check": "A stale or tampered candidate is refused without changing the prior artifact."
+    },
+    {
+      "id": "LOOP-W02",
+      "title": "GOV.UK Service Manual: Moderated Usability Testing",
+      "upstream": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+      "disposition": "core-method",
+      "reason": "Provides a way to observe users attempting the intended task without confusing interviews with successful usage.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02",
+      "artifact_and_handoff": "Give an intended user a neutral task, then capture observed attempts and obstacles for the maintainer.",
+      "failure_check": "A result reached only after coaching is not unassisted success; a retest is required after a fix."
+    },
+    {
+      "id": "LOOP-W03",
+      "title": "DORA Software Delivery Performance Metrics",
+      "upstream": "https://dora.dev/guides/dora-metrics/",
+      "disposition": "supporting",
+      "reason": "Useful for release throughput and instability; delivery measures do not establish customer value.",
+      "evidence_level": "publisher-source-reviewed",
+      "checked_at": "2026-12-02"
+    }
+  ]
+}

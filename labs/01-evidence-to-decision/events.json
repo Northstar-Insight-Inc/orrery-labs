@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-01-01T12:00:00Z",
+  "suppliers": [
+    "SUP-A"
+  ],
+  "events": [
+    {
+      "event_id": "E-1",
+      "invoice_id": "INV-7",
+      "supplier_id": "SUP-A",
+      "amount_cents": 10000
+    },
+    {
+      "event_id": "E-1",
+      "invoice_id": "INV-7",
+      "supplier_id": "SUP-A",
+      "amount_cents": 10000
+    },
+    {
+      "event_id": "E-2",
+      "invoice_id": "INV-8",
+      "supplier_id": "SUP-A",
+      "amount_cents": 15000
+    },
+    {
+      "event_id": "E-3",
+      "invoice_id": "INV-8",
+      "supplier_id": "SUP-A",
+      "amount_cents": 15500
+    },
+    {
+      "event_id": "E-4",
+      "invoice_id": "INV-9",
+      "supplier_id": "SUP-B",
+      "amount_cents": 8000
+    }
+  ]
+}
